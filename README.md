@@ -95,11 +95,16 @@ You can request the image on its own with the MCP `spectrogram` tool. For exampl
 
 ```json
 {
-  "tool": "spectrogram",
-  "arguments": {
-    "source": "interview.mp3",
-    "start": 30,
-    "duration": 20
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "spectrogram",
+    "arguments": {
+      "source": "interview.mp3",
+      "start": 30,
+      "duration": 20
+    }
   }
 }
 ```
